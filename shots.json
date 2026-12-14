@@ -1,0 +1,18 @@
+[
+  {
+    "name": "01-reel.jpg",
+    "query": "?demo=reel"
+  },
+  {
+    "name": "02-cast.jpg",
+    "query": "?demo=cast"
+  },
+  {
+    "name": "03-catch.jpg",
+    "query": "?demo=catch"
+  },
+  {
+    "name": "04-shop.jpg",
+    "query": "?demo=shop"
+  }
+]
